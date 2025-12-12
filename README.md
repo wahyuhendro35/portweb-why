@@ -1,73 +1,38 @@
-# Welcome to your Lovable project
+# portweb-why
 
-## Project info
+Portweb-why adalah website portofolio modern yang dirancang untuk menampilkan proyek, keterampilan, dan identitas profesional secara ringkas dan menarik. Dibangun dengan teknologi web masa kini, proyek ini berfokus pada kecepatan, estetika, dan kemudahan pengembangan.
 
-**URL**: https://lovable.dev/projects/1529499b-54b8-4e2f-b514-719d233447a1
+---
 
-## How can I edit this code?
+## ✨ Deskripsi
 
-There are several ways of editing your application.
+Website ini dibuat sebagai portofolio personal yang menampilkan informasi tentang diri, daftar proyek, pengalaman, dan kontak. Dengan struktur yang clean dan responsif, portweb-why cocok digunakan sebagai halaman showcase untuk kebutuhan profesional maupun branding personal.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/1529499b-54b8-4e2f-b514-719d233447a1) and start prompting.
+## 🚀 Fitur Utama
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Halaman Portofolio** — menampilkan daftar proyek secara terstruktur.
+- **Desain Responsif** — dapat diakses dengan baik di perangkat mobile, tablet, dan desktop.
+- **Performa Cepat** — memanfaatkan arsitektur modern untuk loading cepat.
+- **UI Bersih & Minimalis**.
+- **Mudah Dikembangkan dan Dikustomisasi.**
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🛠️ Teknologi yang Digunakan
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Proyek ini dibangun menggunakan teknologi modern dalam ekosistem pengembangan web:
 
-Follow these steps:
+- **Vite** — sebagai build tool yang ringan dan super cepat.
+- **React / TypeScript / JavaScript** — (tergantung penggunaan di proyekmu).
+- **Tailwind CSS** — styling ringkas dan fleksibel.
+- **Tech Dev Tools** — berbagai tool pendukung untuk optimasi dan workflow development.
+
+---
+
+## 🔧 Cara Menjalankan di Lokal
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+npm install
 npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What fakenologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/1529499b-54b8-4e2f-b514-719d233447a1) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
